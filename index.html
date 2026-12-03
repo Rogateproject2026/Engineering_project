@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rogate Sitompul | Engineering Portfolio</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f7fb;
+      color: #1f2937;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0f2747, #185b8d);
+      color: white;
+      padding: 60px 24px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0 0 10px;
+      font-size: 36px;
+    }
+
+    header p {
+      max-width: 750px;
+      margin: auto;
+      font-size: 18px;
+    }
+
+    main {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 22px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 24px;
+      box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+      border-top: 4px solid #1478b8;
+    }
+
+    .card h2 {
+      margin-top: 0;
+      font-size: 21px;
+      color: #12375a;
+    }
+
+    .card p {
+      min-height: 100px;
+    }
+
+    .tools {
+      color: #526271;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 10px 18px;
+      background: #1478b8;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+
+    .button:hover {
+      background: #0e5c8f;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      color: #667085;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Rogate Sitompul</h1>
+  <p>
+    Electrical Engineer with experience in manufacturing maintenance,
+    equipment reliability, process quality, and engineering improvement.
+  </p>
+</header>
+
+<main>
+  <div class="section-title">
+    <h2>Engineering Project Portfolio</h2>
+    <p>Selected projects in process quality, equipment reliability, and maintenance management.</p>
+  </div>
+
+  <section class="projects">
+
+    <article class="card">
+      <h2>SMT Printing Process Stability Dashboard</h2>
+      <p>
+        Analysis of SPI solder-paste volume and AOI inspection performance
+        using control charts, process capability, yield, and defect trends.
+      </p>
+      <div class="tools">Excel · SPC · X̄-R Chart · Cp/Cpk</div>
+      <a class="button"
+         href="SMT_Printing_Process_Stability_Dashboard.html">
+        View Project
+      </a>
+    </article>
+
+    <article class="card">
+      <h2>Machine Reliability Dashboard</h2>
+      <p>
+        Equipment reliability analysis using MTTR, MTBF, availability,
+        downtime trends, and failure-cause analysis.
+      </p>
+      <div class="tools">Excel · Power BI · Reliability Analysis</div>
+      <a class="button"
+         href="Machine_Reliability_Dashboard.html">
+        View Project
+      </a>
+    </article>
+
+    <article class="card">
+      <h2>SMT Spare Parts Management Dashboard</h2>
+      <p>
+        Spare-parts inventory monitoring based on current stock, reorder
+        points, criticality, stock status, and purchasing recommendations.
+      </p>
+      <div class="tools">Excel · Power BI · Inventory Management</div>
+      <a class="button"
+         href="SMT_Line_SpareParts_Dashboard.html">
+        View Project
+      </a>
+    </article>
+
+  </section>
+</main>
+
+<footer>
+  Engineering Portfolio · Rogate Sitompul
+</footer>
+
+</body>
+</html>
